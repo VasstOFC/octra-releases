@@ -47,7 +47,7 @@ function applyRelease(data) {
   if (downloadBtn) downloadBtn.href = data.setupUrl;
   if (releaseLink) releaseLink.href = data.releaseUrl;
 
-  document.title = `Octra Launcher — pobierz v${version}`;
+  document.title = `Octra App — pobierz v${version}`;
 }
 
 async function loadLatestRelease() {
